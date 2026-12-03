@@ -1,8 +1,8 @@
 {
   "maxWidth": 640,
   "quality": 68,
-  "originalBytes": 10897629,
-  "mobileBytes": 2613454,
+  "originalBytes": 11228743,
+  "mobileBytes": 2671682,
   "images": {
     "assets/cases/brand-work-01.webp": "assets/mobile/cases/brand-work-01.webp",
     "assets/cases/brand-work-02.webp": "assets/mobile/cases/brand-work-02.webp",
@@ -11,6 +11,8 @@
     "assets/cases/commerce-work-02.webp": "assets/mobile/cases/commerce-work-02.webp",
     "assets/cases/commerce-work-03.webp": "assets/mobile/cases/commerce-work-03.webp",
     "assets/cases/commerce-work-04.webp": "assets/mobile/cases/commerce-work-04.webp",
+    "assets/cases/dance-with-bear-concept.webp": "assets/mobile/cases/dance-with-bear-concept.webp",
+    "assets/cases/gulong-millet-gift-box.webp": "assets/mobile/cases/gulong-millet-gift-box.webp",
     "assets/cases/illustration-work-01.webp": "assets/mobile/cases/illustration-work-01.webp",
     "assets/cases/illustration-work-02.webp": "assets/mobile/cases/illustration-work-02.webp",
     "assets/cases/illustration-work-03.webp": "assets/mobile/cases/illustration-work-03.webp",
